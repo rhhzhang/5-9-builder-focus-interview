@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find &amp; Forge Focus Interview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Platypi:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="hero-path hero-path-left" aria-hidden="true"></div>
+      <div class="hero-path hero-path-right" aria-hidden="true"></div>
+
+      <header class="hero card">
+        <div class="hero-copy">
+          <p class="eyebrow">Find &amp; forge your own path</p>
+          <h1>A focus interview for 5-9 builders.</h1>
+          <p class="hero-text">
+            This app interviews someone for 15-20 minutes, extracts the real
+            inputs behind their idea pile, and turns the mess into a Manifesto
+            and prioritized Goals Stack.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#interview">Start interview</a>
+            <button class="button button-secondary" id="load-sample" type="button">
+              Load sample run
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="logo-lockup">
+            <span class="logo-mark">hz</span>
+            <div>
+              <p class="logo-name">Hannah Zhang</p>
+              <p class="logo-tag">Interview-led focus tool</p>
+            </div>
+          </div>
+          <ul class="hero-list">
+            <li>One question at a time</li>
+            <li>Built from the 4-step framework</li>
+            <li>Outputs a clear sequence, not vague inspiration</li>
+          </ul>
+        </aside>
+      </header>
+
+      <main id="interview" class="workspace">
+        <section class="process-nav card">
+          <div class="process-heading">
+            <p class="section-kicker">Interview flow</p>
+            <h2>Dump. Manifesto. Constraints. Priorities.</h2>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-meta">
+              <span id="phase-label">Phase 1</span>
+              <span id="progress-label">1 / 19</span>
+            </div>
+            <div class="progress-bar">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="interview-layout">
+          <section class="card interview-card">
+            <div class="section-head">
+              <p class="section-kicker" id="question-phase">Phase 1 · The Dump</p>
+              <h3 id="question-title">Question title</h3>
+            </div>
+
+            <p id="question-body" class="question-body"></p>
+            <p id="question-hint" class="question-hint"></p>
+
+            <div id="response-area" class="response-area"></div>
+
+            <div class="interview-actions">
+              <button class="button button-secondary" id="back-button" type="button">
+                Back
+              </button>
+              <button class="button button-primary" id="next-button" type="button">
+                Next
+              </button>
+            </div>
+          </section>
+
+          <aside class="card side-panel">
+            <section class="snapshot">
+              <div class="snapshot-head">
+                <p class="section-kicker">Captured so far</p>
+                <button class="link-button" id="jump-output" type="button">See output</button>
+              </div>
+              <div id="snapshot-content" class="snapshot-content"></div>
+            </section>
+
+            <section class="phase-list-wrap">
+              <p class="section-kicker">Phases</p>
+              <ol class="phase-list">
+                <li>01 Dump the landscape</li>
+                <li>02 Build the manifesto</li>
+                <li>03 Reality-check constraints</li>
+                <li>04 Generate the goals stack</li>
+              </ol>
+            </section>
+          </aside>
+        </section>
+
+        <section class="card output-card" id="output-card">
+          <div class="output-head">
+            <div>
+              <p class="section-kicker">Output</p>
+              <h2>Manifesto + Goals Stack</h2>
+            </div>
+            <div class="output-actions">
+              <button class="button button-primary" id="generate" type="button">
+                Generate output
+              </button>
+              <button class="button button-secondary" id="copy-output" type="button">
+                Copy markdown
+              </button>
+            </div>
+          </div>
+          <div id="output" class="output-pane">
+            <p class="empty-state">
+              Complete the interview or load the sample run to see the generated
+              strategy.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
